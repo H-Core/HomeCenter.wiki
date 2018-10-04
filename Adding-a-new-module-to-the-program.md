@@ -10,4 +10,4 @@ Steps:
 8. Done! The module should appear in the settings.
 
 Image of the desired tab:
-[[https://github.com/username/repository/blob/master/Documents/Wiki/Images/setting-plugins-assemblies.png|alt=Settings Window]]
+[[https://github.com/HavenDV/HomeCenter.NET/blob/master/Documents/Wiki/Images/setting-plugins-assemblies.png|alt=Settings Window]]
